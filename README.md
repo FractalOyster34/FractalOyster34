@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi everyone, I'm FractalOyster34 🐛
 
-<!--
-**FractalOyster34/FractalOyster34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · C++
 
-Here are some ideas to get you started:
+**Daily drivers:** Dart, SQL & PostgreSQL, Python & PyTorch, C++ & Python, Go & Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Spoken languages
+
+- Native Norwegian, conversational Arabic
+
+### Right now
+
+- 🧪 Exploring debugging
+- 🔨 Building a notes app
+- 📚 Learning Ruby and Dart
+
+### A few things about me
+
+- 🎯 Interested in Linux and type systems
+- 📍 Based in Glasgow United Kingdom
+- ⚡ Enjoys kayaking
+- 🔭 Currently building a browser extension
+
+### On my radar
+
+- Linux
+- type systems
+- automation
